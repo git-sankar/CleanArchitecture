@@ -1,0 +1,65 @@
+# .gitignore for .NET Projects
+
+## Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.iml
+
+## Build Output
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.nupkg
+*.snupkg
+
+## Environment
+.env
+.env.local
+appsettings.Development.json
+appsettings.*.json
+
+## IDE & Tools
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+## Test Results
+TestResults/
+coverage/
+*.trx
+
+## Database
+*.db
+*.sqlite
+*.sqlite3
+
+## Logs
+logs/
+*.log
+
+## NuGet
+.nuget/
+packages/
+!packages/repositories.config
+
+## Node (if using npm/yarn for frontend)
+node_modules/
+dist/
+build/
+
+## Temporary Files
+*.tmp
+*.bak
+*.temp
+
+## Application Specific
+appsettings.Production.json
+migrations/seed-data/
+local-settings.json
